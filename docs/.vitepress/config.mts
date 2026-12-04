@@ -48,8 +48,8 @@ export default defineConfig({
         collapsed: false,
         items: [
           { text: 'معرفی ماژول‌های تغذیه', link: '/power-modules/' },
-          { text: 'ماژول مبدل باک <span class="latin">TPS54202 (EML01)</span>', link: '/power-modules/tps54202' },
-          { text: 'ماژول شارژر باتری <span class="latin">CN3702 (EML02)</span>', link: '/power-modules/cn3702' }
+          { text: 'ماژول مبدل باک <span class="latin">TPS54202</span>', link: '/power-modules/tps54202' },
+          { text: 'ماژول شارژر باتری دو سل <span class="latin">CN3702</span>', link: '/power-modules/cn3702' }
         ]
       },
       {

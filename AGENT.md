@@ -63,16 +63,16 @@ When adding any new hardware component or module, follow this standard structure
 
 ## Module Pages (Assets, 3D Model, Downloads)
 
-Reference implementation: `docs/power-modules/tps54202.md` (EML01).
+Reference implementation: `docs/power-modules/tps54202.md`.
 
-- **Assets** live in `docs/public/modules/<code>/` (e.g. `eml01/`):
+- **Assets** live in `docs/public/modules/<slug>/` (slug = main IC lowercase, e.g. `tps54202/`; products are named by their IC, never by an internal `EMLxx` code):
   - `top.webp`, `top-headers.webp`, `bottom.webp` — Altium 3D renders, background removed and cropped
   - `schematic.svg`, `pcb-top.svg` — vector pages converted from the Altium PDF (`pdftocairo -svg`)
-  - `<code>.glb`, `<code>-no-headers.glb` — 3D models for the `<Model3D>` viewer
+  - `<slug>.glb`, `<slug>-no-headers.glb` — 3D models for the `<Model3D>` viewer
   - `downloads/` — IntLib, STEP and PDF files offered for download
 - **3D models** are generated from the STEP file, never edited by hand:
-  1. Describe the module in `scripts/models/<code>.json` (STEP path, board textures, part colours, outputs).
-  2. Run `npm run model scripts/models/<code>.json`.
+  1. Describe the module in `scripts/models/<slug>.json` (STEP path, board textures, part colours, outputs).
+  2. Run `npm run model scripts/models/<slug>.json`.
 - **3D viewer**: `<ClientOnly><Model3D :variants="[...]" poster="..." /></ClientOnly>` (component in `docs/.vitepress/theme/components/Model3D.vue`).
 - **Latin digits**: the site font uses Persian digits (`ss01`). Wrap part numbers and codes outside of `code` spans in `<span class="latin">…</span>`.
 - **Do not publish unverified numbers**: values from an IC datasheet must be labelled as such until measured on the module.

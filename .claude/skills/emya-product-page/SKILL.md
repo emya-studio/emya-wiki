@@ -84,15 +84,15 @@ answer "all correct" or fix one line. The type file lists what must be confirmed
 
 ### 5. Prepare the assets
 
-Asset folder: `docs/public/modules/<code>/` (`<code>` = product code lowercase, e.g. `eml02`).
+Asset folder: `docs/public/modules/<slug>/` (`<slug>` = main IC lowercase, same as the page, e.g. `cn3702`). Products are named by their real IC everywhere on the wiki — never by an internal code like `EMLxx`.
 - **Photos** — `python3 -I <skill>/scripts/prep_photo.py <screenshot> <out-base>`: removes the
   flat Altium background and axis gizmo, crops to the board, writes `.png` + `.webp`. Look at the
   result. Add `--pad 0` for a 3D texture, which must match the board outline exactly.
 - **Schematic image** — pick a crop box (preview pixels = PDF points) around the circuit only,
   without sheet frame, title block or heading, then `schematic_svg.py <pdf> <out.svg> --crop X Y W H`.
-- **Downloads** — in `downloads/`, named `<CODE>_<NAME>_v<ver>.<ext>`; the IntLib keeps its name.
-- **3D model** — config `scripts/models/<code>.json` (start from an existing one), then
-  `npm run model -- scripts/models/<code>.json`. Exclude DNP parts (their STEP bodies can float
+- **Downloads** — in `downloads/`, named `<NAME>_v<ver>.<ext>` (e.g. `CN3702_v1.0.0.step`); the IntLib keeps its name.
+- **3D model** — config `scripts/models/<slug>.json` (start from an existing one), then
+  `npm run model -- scripts/models/<slug>.json`. Exclude DNP parts (their STEP bodies can float
   or hang far below the board) and make a second output without headers. Board top texture
   only from a **bare-board** image (3D bodies hidden): a render with components makes every
   part appear twice. No bare-board image → no texture. Ask the user to check the model in the

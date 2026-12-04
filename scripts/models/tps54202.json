@@ -1,9 +1,9 @@
 {
-  "step": "docs/public/modules/eml01/downloads/EML01_TPS54X02_v1.1.0.step",
+  "step": "docs/public/modules/tps54202/downloads/TPS54X02_v1.1.0.step",
   "board": "Board",
   "textures": {
-    "top": "scripts/models/eml01/tex-top.png",
-    "bottom": "scripts/models/eml01/tex-bottom.jpg"
+    "top": "scripts/models/tps54202/tex-top.png",
+    "bottom": "scripts/models/tps54202/tex-bottom.jpg"
   },
   "colors": {
     "Board": [0.16, 0.32, 0.14],
@@ -37,7 +37,7 @@
   },
   "exclude": ["R2"],
   "outputs": [
-    { "file": "docs/public/modules/eml01/eml01.glb" },
-    { "file": "docs/public/modules/eml01/eml01-no-headers.glb", "exclude": ["J1", "J2"] }
+    { "file": "docs/public/modules/tps54202/tps54202.glb" },
+    { "file": "docs/public/modules/tps54202/tps54202-no-headers.glb", "exclude": ["J1", "J2"] }
   ]
 }

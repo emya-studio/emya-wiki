@@ -5,7 +5,7 @@
 
 The flat background colour (sampled from the screenshot's corners) is flood-filled
 from the edges to transparent, the image is cropped to the board, and
-<out-base>.png and <out-base>.webp are written (e.g. docs/public/modules/eml02/top).
+<out-base>.png and <out-base>.webp are written (e.g. docs/public/modules/cn3702/top).
 Only background connected to the border is removed, so grey parts on the board stay.
 
 Altium's axis gizmo (pure red/green/blue strokes in the bottom-left corner of the view)

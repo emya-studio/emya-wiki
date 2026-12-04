@@ -5,12 +5,12 @@ chargers, sensor boards. Approved examples: `docs/power-modules/tps54202.md` (ad
 buck) and `docs/power-modules/cn3702.md` (charger with status pins and options).
 
 Files: page `docs/<category>/<slug>.md` (slug = main IC lowercase); assets in
-`docs/public/modules/<code>/`: `top.{png,webp}`, `top-headers.{png,webp}`, `schematic.svg`,
-`<code>.glb`, `<code>-no-headers.glb`, `downloads/`.
+`docs/public/modules/<slug>/` (same slug as the page — the IC name, never an internal code like `EMLxx`): `top.{png,webp}`, `top-headers.{png,webp}`, `schematic.svg`,
+`<slug>.glb`, `<slug>-no-headers.glb`, `downloads/`.
 
 ## Confirm with the user (workflow step 4)
 
-- Product name, code (`EMLxx`), hardware version, category
+- Product name, hardware version, category (products are named by their IC; internal codes like `EMLxx` never appear on the wiki)
 - Main IC and variants — which is mainstream, which is rare
 - Pin order **left to right, looking at the top with the headers at the bottom**, as
   connector-pin + name. Mesh order in the STEP doesn't say which pin is 1, and the physical
@@ -55,7 +55,7 @@ indicators and the NTC option), in the same style.
 
 ````markdown
 ---
-title: {نوع ماژول به فارسی} {MAIN_IC} ({CODE})
+title: {نوع ماژول به فارسی} {MAIN_IC}
 description: {one Persian sentence: what it is, main IC, key range}
 ---
 
@@ -64,18 +64,17 @@ description: {one Persian sentence: what it is, main IC, key range}
 {One or two Persian sentences: what it does, key ratings, built on `{MAIN_IC}` from {vendor}.}
 
 <div class="module-meta">
-  <span class="badge-pin">کد محصول: <span class="latin">{CODE}</span></span>
   <span class="badge-pin">نسخه سخت‌افزار: <span class="latin">{VERSION}</span></span>
   <span class="badge-warn">پیش‌نویس — در حال تکمیل</span>   <!-- removed on publish -->
 </div>
 
 <div class="module-gallery">
   <figure>
-    <img src="/modules/{code}/top.webp" alt="نمای بالای ماژول {CODE} بدون پین‌هدر" />
+    <img src="/modules/{slug}/top.webp" alt="نمای بالای ماژول {MAIN_IC} بدون پین‌هدر" />
     <figcaption>نمای بالا — بدون پین‌هدر (حالت ارسال)</figcaption>
   </figure>
   <figure>
-    <img src="/modules/{code}/top-headers.webp" alt="نمای بالای ماژول {CODE} با پین‌هدر لحیم‌شده" />
+    <img src="/modules/{slug}/top-headers.webp" alt="نمای بالای ماژول {MAIN_IC} با پین‌هدر لحیم‌شده" />
     <figcaption>نمای بالا — با پین‌هدر لحیم‌شده</figcaption>
   </figure>
 </div>
@@ -118,7 +117,7 @@ description: {one Persian sentence: what it is, main IC, key range}
 
 ماژول **بدون پین‌هدر لحیم‌شده** ارسال می‌شود و پین‌هدرهای **زاویه‌دار (Right-Angle)** همراه آن است. …
 
-1. **نصب عمودی روی برد اصلی (PCB Mount)** — … فوت‌پرینت آماده `{CODE}_{NAME}` در [کتابخانه آلتیوم](#دانلود-فایل‌ها) موجود است.
+1. **نصب عمودی روی برد اصلی (PCB Mount)** — … فوت‌پرینت آماده این ماژول در [کتابخانه آلتیوم](#دانلود-فایل‌ها) موجود است.
 2. **اتصال با سیم جامپر** — با پین‌هدر لحیم‌شده، از سیم‌های جامپر سرماده …
 3. **لحیم مستقیم سیم** — …
 
@@ -139,7 +138,7 @@ a numbered step-by-step procedure.}
 ## نقشه شماتیک
 
 <div class="module-figure">
-  <img src="/modules/{code}/schematic.svg" alt="شماتیک ماژول {CODE} {MAIN_IC}" />
+  <img src="/modules/{slug}/schematic.svg" alt="شماتیک ماژول {MAIN_IC}" />
 </div>
 
 ## مشخصات مکانیکی
@@ -155,24 +154,24 @@ a numbered step-by-step procedure.}
 <ClientOnly>
   <Model3D
     :variants="[
-      { label: 'با پین‌هدر', src: '/modules/{code}/{code}.glb' },
-      { label: 'بدون پین‌هدر', src: '/modules/{code}/{code}-no-headers.glb' }
+      { label: 'با پین‌هدر', src: '/modules/{slug}/{slug}.glb' },
+      { label: 'بدون پین‌هدر', src: '/modules/{slug}/{slug}-no-headers.glb' }
     ]"
-    poster="/modules/{code}/top.webp"
-    alt="مدل سه‌بعدی ماژول {CODE} {MAIN_IC}"
+    poster="/modules/{slug}/top.webp"
+    alt="مدل سه‌بعدی ماژول {MAIN_IC}"
   />
 </ClientOnly>
 
 ## دانلود فایل‌ها
 
 <div class="downloads">
-  <a href="/modules/{code}/downloads/EM_LIB.IntLib" download>
+  <a href="/modules/{slug}/downloads/EM_LIB.IntLib" download>
     <span class="dl-title">📚 کتابخانه آلتیوم (شماتیک + فوت‌پرینت)</span>
     <span class="dl-meta">EM_LIB.IntLib · {size}</span>
   </a>
-  <a href="/modules/{code}/downloads/{CODE}_{NAME}_v{VERSION}.step" download>
+  <a href="/modules/{slug}/downloads/{NAME}_v{VERSION}.step" download>
     <span class="dl-title">🧊 مدل سه‌بعدی STEP</span>
-    <span class="dl-meta">{CODE}_{NAME}_v{VERSION}.step · {size}</span>
+    <span class="dl-meta">{NAME}_v{VERSION}.step · {size}</span>
   </a>
 </div>
 

@@ -1,8 +1,8 @@
 {
-  "step": "docs/public/modules/eml02/downloads/EML02_CN3702_v1.0.0.step",
+  "step": "docs/public/modules/cn3702/downloads/CN3702_v1.0.0.step",
   "board": "Board",
   "textures": {
-    "top": "scripts/models/eml02/tex-top.png"
+    "top": "scripts/models/cn3702/tex-top.png"
   },
   "colors": {
     "Board": [0.16, 0.32, 0.14],
@@ -43,7 +43,7 @@
   },
   "exclude": ["L2", "NTC1"],
   "outputs": [
-    { "file": "docs/public/modules/eml02/eml02.glb" },
-    { "file": "docs/public/modules/eml02/eml02-no-headers.glb", "exclude": ["J1", "J2", "J3"] }
+    { "file": "docs/public/modules/cn3702/cn3702.glb" },
+    { "file": "docs/public/modules/cn3702/cn3702-no-headers.glb", "exclude": ["J1", "J2", "J3"] }
   ]
 }
