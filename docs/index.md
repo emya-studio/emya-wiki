@@ -33,7 +33,7 @@ features:
     <a href="/power-modules/cn3702">
       <img src="/modules/cn3702/top-headers.webp" alt="ماژول شارژر باتری دو سل CN3702" />
       <span class="pc-title">شارژر باتری دو سل <span class="latin">CN3702</span></span>
-      <span class="pc-desc">شارژ باتری لیتیومی دو سل (8.4 ولت) با ورودی 7.5 تا 28 ولت، حدود 1.5 آمپر</span>
+      <span class="pc-desc">شارژ باتری لیتیومی دو سل (8.4 ولت) با ورودی 8 تا 24 ولت، حدود 1.5 آمپر</span>
     </a>
   </div>
 </div>
