@@ -953,6 +953,30 @@ body,
   width: 100%;
 }
 
+/* Labelled solder-pad map: an inline SVG over the top render; scales as one unit */
+.pad-map {
+  margin: 1.5rem 0;
+  padding: 12px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+
+.pad-map svg {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.vp-doc .pad-map figcaption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--vp-c-text-2);
+  text-align: center;
+}
+
 .module-figure.dark-bg {
   background: #1b1b1f;
 }
