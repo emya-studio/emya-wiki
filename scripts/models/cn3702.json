@@ -41,7 +41,6 @@
     "J2": { "min": [null, 2.65, -0.05], "max": [null, 5.35, 2.55], "color": [0.07, 0.07, 0.07] },
     "J3": { "min": [null, 2.65, -0.05], "max": [null, 5.35, 2.55], "color": [0.07, 0.07, 0.07] }
   },
-  "exclude": ["L2", "NTC1"],
   "outputs": [
     { "file": "docs/public/modules/cn3702/cn3702.glb" },
     { "file": "docs/public/modules/cn3702/cn3702-no-headers.glb", "exclude": ["J1", "J2", "J3"] }
