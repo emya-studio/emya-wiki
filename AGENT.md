@@ -95,4 +95,4 @@ When creating a new file:
 ## External Links Reference
 - **Main / Studio**: `https://emya.ir`
 - **Shop**: `https://shop.emya.ir`
-- **Wiki**: Hosted at `https://wiki.emya.tech` (mapped via `docs/public/CNAME`)
+- **Wiki**: Hosted at `https://wiki.emyatech.com` (mapped via `docs/public/CNAME`)

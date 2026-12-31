@@ -46,6 +46,7 @@ jobs:
         env:
           HOST: ${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}
           PORT: ${{ secrets.SSH_PORT || '22' }}
+          # Server folder keeps the old domain name; nginx root points here
           ROOT: /var/www/wiki.emya.tech
         run: |
           RELEASE="$ROOT/releases/$(date +%Y%m%d%H%M%S)-${GITHUB_SHA::7}"

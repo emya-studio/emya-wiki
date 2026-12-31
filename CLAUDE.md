@@ -6,7 +6,7 @@ Comprehensive guide and instructions for Claude Code and AI agents working on th
 - **Project**: Emya Electronics & Hardware Documentation Wiki
 - **Organization**: `emya-studio`
 - **Engine**: VitePress 1.6+ (Vue 3, Vite, TypeScript)
-- **Deployment**: GitHub Actions -> build -> rsync over SSH to own server (`/var/www/wiki.emya.tech/current`), served by nginx (`deploy/nginx-wiki.emya.tech.conf`)
+- **Deployment**: GitHub Actions -> build -> rsync over SSH to own server (`/var/www/wiki.emya.tech/current`), served by nginx (`deploy/nginx-wiki.emyatech.com.conf`)
 - **Primary Language**: Persian (`fa-IR`) with full Right-to-Left (RTL) support
 
 ---
@@ -43,7 +43,7 @@ emya-wiki/
 │   │       ├── custom.css         # Persian RTL, custom tables, layout rules
 │   │       └── index.ts          # Interactive sidebar resizer and theme init
 │   ├── public/
-│   │   ├── CNAME                  # Custom domain configuration (wiki.emya.tech)
+│   │   ├── CNAME                  # Custom domain configuration (wiki.emyatech.com)
 │   │   ├── emya-wiki-logo-light.svg
 │   │   ├── emya-wiki-logo-dark.svg
 │   │   └── favicon.svg            # Emya hardware symbol (< ● >)
